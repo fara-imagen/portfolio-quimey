@@ -14,6 +14,7 @@ Sitio de una página, en español e inglés. HTML, CSS y JavaScript puros, sin n
 | `404.html` | Página de error |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Buscadores y asistentes de IA |
 | `netlify.toml` | Seguridad y caché en Netlify |
+| `google7710944c3d987d7a.html` | Verificación de Google Search Console, no borrar |
 
 ## Dirección
 
