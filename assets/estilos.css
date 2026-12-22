@@ -61,14 +61,14 @@ h1{font-size:21cqi;line-height:.94;margin-left:-.04em}
 /* trabajos */
 .trab{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);perspective:1400px}
 .tar{padding:22px;display:flex;flex-direction:column;gap:18px;will-change:transform;text-align:left;width:100%;border-radius:var(--r)}
-.tar h3{font-size:clamp(23px,2.25vw,33px);text-transform:uppercase;min-height:2.08em;display:flex;justify-content:space-between;gap:10px}
+.tar .tit{font-size:clamp(23px,2.25vw,33px);text-transform:uppercase;min-height:2.08em;display:flex;justify-content:space-between;gap:10px}
 .tar .n{font-stretch:100%;font-size:17px;font-weight:600;letter-spacing:0;line-height:1.7;flex:none}
 .tar .cub{border-radius:14px;aspect-ratio:3/2;width:100%}
 .tar img{width:100%;height:100%;object-fit:cover}
 .ent.dob{grid-column:span 2;display:flex}
 .tar.dob .cub{aspect-ratio:auto;flex:1;min-height:0}.tar.dob img{position:absolute;inset:0}
-.tar.fila2 h3{min-height:0}
-.tar.nar h3{color:var(--na)}.tar.nar .n{color:var(--cr)}
+.tar.fila2 .tit{min-height:0}
+.tar.nar .tit{color:var(--na)}.tar.nar .n{color:var(--cr)}
 .cur{position:fixed;left:0;top:0;z-index:40;pointer-events:none;background:var(--na);color:var(--ng);font-weight:750;font-stretch:112%;font-size:16px;border-radius:99px;padding:11px 20px;opacity:0;will-change:transform;transition:opacity .16s}
 .cur.on{opacity:1}
 
@@ -193,7 +193,7 @@ dialog.fi::backdrop{background:var(--na)}
  :root{--g:11px;--r:20px}
  .trab{grid-template-columns:1fr}
  .ent.dob{grid-column:auto}.tar.dob .cub{aspect-ratio:3/2}
- .tar{padding:18px;gap:14px}.tar h3{min-height:0;font-size:27px}
+ .tar{padding:18px;gap:14px}.tar .tit{min-height:0;font-size:27px}
  .bio .tx,.bot,.lis li{grid-template-columns:1fr}
  .lis b{font-size:25px}
  .exp button{grid-template-columns:1fr auto;gap:0 12px;padding:13px 16px 13px 22px}

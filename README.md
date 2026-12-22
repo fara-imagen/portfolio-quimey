@@ -15,12 +15,9 @@ Sitio de una página, en español e inglés. HTML, CSS y JavaScript puros, sin n
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Buscadores y asistentes de IA |
 | `netlify.toml` | Seguridad y caché en Netlify |
 
-## Antes de publicar: poner el dominio
+## Dirección
 
-La dirección final todavía no está definida. En su lugar figura `https://dominio-pendiente.example`.
-Buscar y reemplazar ese texto en `index.html`, `robots.txt`, `sitemap.xml` y `llms.txt`.
-
-Después de publicar: verificar el dominio en Google Search Console y enviar `sitemap.xml`.
+La web usa `https://quimeymunilla.netlify.app`. Si algún día pasa a un dominio propio, buscar y reemplazar esa dirección en `index.html`, `robots.txt`, `sitemap.xml` y `llms.txt`.
 
 ## Para editar
 
